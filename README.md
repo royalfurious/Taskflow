@@ -1,4 +1,4 @@
-# Primetrade.ai - Full-Stack Assignment
+# TaskFlow - Full-Stack Assignment
 
 This repo contains a full-stack demo app with authentication, a dashboard, and CRUD for tasks.
 
